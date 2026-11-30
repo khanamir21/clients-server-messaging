@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# IDEs
+.idea/
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+
+
+# Local config
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+*/data/**/*
+!*/data/**/.gitkeep
+
+*/clients/**
+!*/clients/.gitkeep
+
+logs/*
+!logs/.gitkeep
